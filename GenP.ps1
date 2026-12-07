@@ -17,7 +17,7 @@ Write-Host $env:GITHUB_WORKSPACE
 
 # https://wiki.dbzer0.com/genp-guides/guide#download-directory
 $Parameters = @{
-	Uri             = "https://hushed-aqua-flamingo.myfilebase.com/ipfs/QmezK7rj2PnaXsyv9JkmbmVMAkWe6kVeTY9vVE3iR4WW5r?filename=GenP_4.2.1_SOURCE.zip&download=true"
+	Uri             = "https://bafybeihkooiwrlqqyq4cvtp3nuwapo6veczn4ib2wagzqvdydazakobriu.ipfs.dweb.link/?filename=GenP.v4.2.1.zip&download=true"
 	OutFile         = "GenP_SOURCE.zip"
 	UseBasicParsing = $true
 	Verbose         = $true
